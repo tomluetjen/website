@@ -1,0 +1,40 @@
+name: Deploy Website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - resume.json
+      - .github/workflows/deploy.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install resume-cli and theme
+        run: npm install --global resume-cli jsonresume-theme-research-engineer
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: true # only needed for PDF export, not HTML
+
+      - name: Export HTML
+        run: resume export --format html --theme research-engineer index
+
+      - name: Upload to webhosting via SFTP
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.6
+        with:
+          username: ${{ secrets.HETZNER_USER }}
+          server: ${{ secrets.HETZNER_HOST }}
+          ssh_private_key: ${{ secrets.HETZNER_SSH_KEY }}
+          local_path: "./index.html"
+          remote_path: ${{ secrets.HETZNER_TARGET_DIR }}
+          sftp_only: true

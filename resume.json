@@ -1,0 +1,197 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
+  "basics": {
+    "name": "Tom Lütjen",
+    "email": "tom@luetjen.me",
+    "url": "https://tom.luetjen.me/",
+    "location": {
+      "city": "Bremen",
+      "region": "Germany"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "tomluetjen",
+        "url": "https://linkedin.com/in/tomluetjen"
+      },
+      {
+        "network": "GitHub",
+        "username": "tomluetjen",
+        "url": "https://github.com/tomluetjen"
+      }
+    ],
+    "summary": "MR Physicist at Fraunhofer MEVIS and Ph.D. student in Physics at the University of Bremen with 5+ years of experience in medical imaging. Currently working on sequence development and ML-based reconstruction in MRI."
+  },
+  "work": [
+    {
+      "name": "Northwestern University, Feinberg School of Medicine",
+      "position": "Visiting Predoctoral Fellow",
+      "location": "Chicago, USA",
+      "startDate": "2026-10",
+      "summary": "Exploring specialized reconstruction algorithms for accelerated 5D flow imaging."
+    },
+    {
+      "name": "Fraunhofer MEVIS, Imaging Physics",
+      "position": "MR Physicist",
+      "location": "Bremen, Germany",
+      "startDate": "2024-02",
+      "highlights": [
+        "Creating a physics-informed MRI reconstruction model in JAX to estimate coupled noise parameters.",
+        "Building a novel 3D MRI sequence for high-spatio temporal resolution in perfusion MRI.",
+        "Developing real-time sequence adaptation to prevent undersampling in free-breathing abdominal MRI."
+      ]
+    },
+    {
+      "name": "University of Bremen, Center for Industrial Mathematics (ZeTeM)",
+      "position": "Student Assistant",
+      "location": "Bremen, Germany",
+      "startDate": "2022-02",
+      "endDate": "2023-09",
+      "highlights": [
+        "Implemented invertible conditional deep neural networks in PyTorch to remove motion artifacts in nanoCT reconstructions."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Bremen",
+      "studyType": "Ph.D.",
+      "area": "Physics",
+      "location": "Bremen, Germany",
+      "startDate": "2024-04",
+      "endDate": "present",
+      "summary": "Thesis: Motion Correction in Arterial Spin Labeling Perfusion MRI for Exact Modeling of Liver Physiology",
+      "highlights": [
+        "Advisor: Prof. Dr. Matthias Günther"
+      ]
+    },
+    {
+      "institution": "University of Bremen",
+      "studyType": "M.Sc.",
+      "area": "Mathematics (minor in Electrical Engineering)",
+      "location": "Bremen, Germany",
+      "startDate": "2021-10",
+      "endDate": "2024-01",
+      "summary": "Thesis: Discrepancy Learning via Normalizing Flows in Magnetic Particle Imaging",
+      "courses": [
+        "Mathematical Methods of Signal and Image Processing",
+        "Mathematical Foundations of Machine Learning",
+        "Deep Learning in Inverse Problems",
+        "Digital Signal Processing in Information Technology"
+      ]
+    },
+    {
+      "institution": "University of Bremen",
+      "studyType": "B.Sc.",
+      "area": "Mathematics (minor in Electrical Engineering)",
+      "location": "Bremen, Germany",
+      "startDate": "2018-10",
+      "endDate": "2021-09",
+      "summary": "Thesis: Modeling of Geometric Deviations in Nano-Computed Tomography",
+      "courses": [
+        "Functional Analysis",
+        "Numerical Analysis",
+        "Statistics",
+        "Electrodynamics"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "torchesnufft",
+      "description": "Differentiable implementation of the non-uniform fast Fourier transform with an exponential of semicircle kernel in PyTorch.",
+      "url": "https://github.com/tomluetjen/torchesnufft",
+      "type": "open source",
+      "roles": [
+        "Creator"
+      ],
+      "startDate": "2026-03",
+      "endDate": "present"
+    },
+    {
+      "name": "torchskradon",
+      "description": "Differentiable implementation of scikit-image's Radon transform and filtered backprojection in PyTorch.",
+      "url": "https://github.com/tomluetjen/torchskradon",
+      "type": "open source",
+      "roles": [
+        "Creator"
+      ],
+      "startDate": "2025-09",
+      "endDate": "present"
+    },
+    {
+      "name": "Innovation Labs: Material Testing Using High-Throughput Nano-Computed Tomography",
+      "entity": "University of Bremen",
+      "roles": [
+        "Developer"
+      ],
+      "type": "research",
+      "startDate": "2021-07",
+      "endDate": "2022-01",
+      "highlights": [
+        "Developed nanoCT simulation framework and implemented ML-based reconstruction methods in PyTorch."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "name": "Learning-Based Approaches for Reconstructions with Inexact Operators in nanoCT Applications",
+      "publisher": "IEEE Transactions on Computational Imaging",
+      "releaseDate": "2024-03",
+      "authors": [
+        "Tom Lütjen",
+        "Fabian Schönfeld",
+        "Alice Oberacker",
+        "Johannes Leuschner",
+        "Maximilian Schmidt",
+        "Anne Wald",
+        "Tobias Kluth"
+      ],
+      "url": "https://doi.org/10.1109/TCI.2024.3380319"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Machine Learning",
+      "keywords": [
+        "PyTorch",
+        "JAX",
+        "DNN Architectures & Training",
+        "Validation",
+        "Data Simulation",
+        "Supervised Learning",
+        "Statistical Learning",
+        "Generative Models",
+        "Regularization"
+      ]
+    },
+    {
+      "name": "Software Development",
+      "keywords": [
+        "Docker",
+        "Git",
+        "CI/CD",
+        "Linux",
+        "Testing",
+        "Benchmarking",
+        "Open Source",
+        "System Design"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "German",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "C1"
+    }
+  ],
+  "meta": {
+    "canonical": "https://tom.luetjen.me/cv/",
+    "lastModified": "2026-12-27",
+    "version": "1.0.0"
+  }
+}
